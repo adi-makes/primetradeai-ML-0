@@ -1,0 +1,16 @@
+# Keep Docker build context small and reproducible
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Job outputs / logs
+metrics.json
+run.log
+out_*.json
+out_*.log
+*.log
+
+# OS junk
+.DS_Store
+
